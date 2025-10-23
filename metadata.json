@@ -1,0 +1,5 @@
+{
+  "name": "Pictogram Card Generator",
+  "description": "An application to generate 58x87mm pictogram cards for speech therapy with children with autism. Users can describe an object, and the AI generates a product-style photo on a white background, with optional Cyrillic or Latin text. The output includes crop marks for easy printing and cutting.",
+  "requestFramePermissions": []
+}
